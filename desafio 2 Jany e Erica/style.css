@@ -1,0 +1,380 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF3E9;
+    color: #49312D;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* ESTRUTURA PRINCIPAL */
+.pagina {
+    display: grid;
+    grid-template-columns: 1fr 0.95fr;
+    width: 100%;
+    max-width: 950px;
+    background: #FFFFFF;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(142, 69, 53, 0.12);
+}
+
+/* FORMULÁRIO */
+.formulario {
+    background: #FFFFFF;
+    padding: 42px;
+}
+
+.identificador {
+    display: inline-block;
+    color: #C56A56;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.formulario h1 {
+    font-size: 27px;
+    color: #8D3F32;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    font-size: 13px;
+    color: #88756F;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.formulario h2 {
+    font-size: 15px;
+    color: #A34F40;
+    margin-bottom: 22px;
+}
+
+/* CAMPOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.campo label {
+    font-size: 12px;
+    color: #604A44;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #EAD9D1;
+    border-radius: 8px;
+    padding: 0 12px;
+    font-size: 13px;
+    color: #49312D;
+    background: #FFFCFA;
+    outline: none;
+    transition: 0.2s;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #D77D69;
+    box-shadow: 0 0 0 3px rgba(215, 125, 105, 0.13);
+}
+
+/* ERROS */
+.erro {
+    color: #D93045;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.invalido {
+    border: 1px solid #D93045 !important;
+}
+
+/* TERMOS */
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 24px;
+    margin-bottom: 30px;
+}
+
+.termos input {
+    margin-top: 3px;
+    accent-color: #C56A56;
+}
+
+.termos label {
+    font-size: 11px;
+    color: #88756F;
+    line-height: 1.6;
+}
+
+.termos a {
+    color: #B65343;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BOTÕES */
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.botoes button {
+    padding: 12px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.cancelar {
+    background: #FFFFFF;
+    color: #B65343;
+    border: 1px solid #D77D69;
+}
+
+.cancelar:hover {
+    background: #FFF1EC;
+}
+
+.enviar {
+    background: #B65343;
+    color: #FFFFFF;
+    border: 1px solid #B65343;
+}
+
+.enviar:hover {
+    background: #8D3F32;
+    transform: translateY(-2px);
+}
+
+/* PAINEL LATERAL */
+.painel-lateral {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(145deg, #8D3F32, #C56A56, #E99A83);
+    min-height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 45px 35px;
+}
+
+.painel-lateral::before {
+    content: "";
+    position: absolute;
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    background: rgba(255, 231, 218, 0.15);
+    top: 180px;
+    left: -130px;
+    z-index: -1;
+}
+
+.painel-lateral::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 231, 218, 0.14);
+    bottom: -90px;
+    right: -70px;
+    z-index: -1;
+}
+
+/* TEXTO LATERAL */
+.texto-painel {
+    width: 100%;
+    color: #FFFFFF;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #FFE0D4;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.texto-painel h2 {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.texto-painel p {
+    color: #FFF0E9;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ILUSTRAÇÃO */
+.ilustracao {
+    width: 100%;
+    min-height: 280px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.cartao {
+    position: absolute;
+    width: 175px;
+    height: 195px;
+    background: #FFF8F2;
+    border-radius: 15px;
+    padding: 25px 18px;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+    box-shadow: 0 15px 30px rgba(80, 35, 25, 0.2);
+    display: grid;
+    grid-template-columns: 25px 1fr;
+    align-content: center;
+    gap: 14px 10px;
+}
+
+.circulo {
+    width: 23px;
+    height: 23px;
+    border-radius: 7px;
+    background: #D77D69;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.linha {
+    height: 7px;
+    background: #EAC6B8;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.linha.curta {
+    width: 65%;
+}
+
+/* LIVROS */
+.livro {
+    position: absolute;
+    width: 115px;
+    height: 20px;
+    border-radius: 5px;
+    left: 5px;
+    bottom: 18px;
+    background: #F5C7B8;
+    box-shadow: 0 5px 0 #D98C78;
+}
+
+.livro-um {
+    transform: rotate(-5deg);
+}
+
+.livro-dois {
+    bottom: 0;
+    left: 20px;
+    background: #FFF0E7;
+    box-shadow: 0 5px 0 #D98C78;
+    transform: rotate(3deg);
+}
+
+/* DETALHES */
+.detalhe {
+    position: absolute;
+    border-radius: 50%;
+    background: #FFE4B9;
+}
+
+.detalhe-um {
+    width: 18px;
+    height: 18px;
+    top: 30px;
+    right: 15px;
+}
+
+.detalhe-dois {
+    width: 12px;
+    height: 12px;
+    bottom: 55px;
+    right: 35px;
+}
+
+/* FRASE INFERIOR */
+.frase-final {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 14px;
+    border-radius: 30px;
+    width: 100%;
+}
+
+.frase-final span {
+    color: #FFE0A8;
+    margin-right: 6px;
+}
+
+/* CELULAR */
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .pagina {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario {
+        padding: 25px;
+    }
+
+    .painel-lateral {
+        min-height: 480px;
+        padding: 30px 25px;
+    }
+
+    .texto-painel h2 {
+        font-size: 24px;
+    }
+
+    .ilustracao {
+        min-height: 240px;
+    }
+}
+
